@@ -140,7 +140,7 @@ To verify that all endpoints, DOM IDs, authentication flows, and calculation eng
 ```bash
 python -m unittest discover tests
 ```
-All 17 unit and integration tests should pass in under 2 seconds.
+All 18 unit and integration tests should pass in under 2 seconds.
 
 ### 2. Retrain the Machine Learning Model
 If you add new training rows to `data/processed/cleaned_city_day.csv` or want to retrain the Random Forest model from scratch:
